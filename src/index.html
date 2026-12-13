@@ -26,15 +26,17 @@
     <div class="deck" id="deck">
       <!-- ===== Barre du haut ===== -->
       <header class="chrome-top">
-        <a href="#accueil" data-go="accueil" class="brand" aria-label="Accueil">JLC</a>
+        <a href="#trivia" data-go="trivia" class="brand" aria-label="Accueil">JLC</a>
         <nav class="tabs" aria-label="Sections">
+          <template><!-- onglets en pause, voir le <template> des slides plus bas -->
           <a href="#accueil" data-go="accueil" data-group="accueil" class="tabs__link">
             <span class="tabs__sq tabs__sq--y"></span>accueil
           </a>
           <a href="#parcours" data-go="parcours" data-group="parcours" class="tabs__link">
             <span class="tabs__sq tabs__sq--g"></span>parcours
           </a>
-          <a href="#encherr" data-go="encherr" data-group="projets" class="tabs__link">
+          </template>
+          <a href="#trivia" data-go="trivia" data-group="projets" class="tabs__link">
             <span class="tabs__sq tabs__sq--p"></span>projets
           </a>
           <a href="#contact" data-go="contact" data-group="contact" class="tabs__link">
@@ -45,6 +47,9 @@
       </header>
 
       <main class="track" id="track">
+        <!-- Slides mises en pause : pour les réactiver, sortir les <section> du <template>
+             (et décommenter les onglets accueil / parcours dans la barre du haut). -->
+        <template id="slides-en-pause">
         <!-- =========================================================
              01 · ACCUEIL (carnet)
         ========================================================== -->
@@ -397,6 +402,7 @@
             </div>
           </div>
         </section>
+        </template>
 
         <!-- =========================================================
              07 · TRIVIA BATTLE (univers : damier violet, quiz)
@@ -422,7 +428,7 @@
               <div class="tv-cards">
                 <div class="tv-card" data-in style="--i: 1">
                   <div class="tv-row">
-                    <span class="tv-pill tv-pill--soft">Projet 05</span>
+                    <span class="tv-pill tv-pill--soft">Projet</span>
                     <span class="tv-pill tv-pill--line">Multijoueur</span>
                   </div>
                   <p class="tv-desc">
@@ -444,15 +450,15 @@
                 <div class="tv-card tv-quiz" data-in style="--i: 2" data-quiz>
                   <div class="tv-row">
                     <span class="tv-pill tv-pill--soft">1/1</span>
-                    <span class="tv-pill tv-pill--line">Portfolio</span>
+                    <span class="tv-pill tv-pill--line">Trivia</span>
                     <span class="tv-timer">?</span>
                   </div>
-                  <h3 class="tv-q">Combien de projets sont présentés dans ce portfolio ?</h3>
+                  <h3 class="tv-q">Combien de questions dans une partie de Trivia Battle ?</h3>
                   <div class="tv-answers">
-                    <button type="button" class="tv-ans"><span class="tv-letter">A.</span><span class="tv-opt">3</span></button>
-                    <button type="button" class="tv-ans"><span class="tv-letter">B.</span><span class="tv-opt">4</span></button>
-                    <button type="button" class="tv-ans" data-ok><span class="tv-letter">C.</span><span class="tv-opt">5</span></button>
-                    <button type="button" class="tv-ans"><span class="tv-letter">D.</span><span class="tv-opt">6</span></button>
+                    <button type="button" class="tv-ans"><span class="tv-letter">A.</span><span class="tv-opt">5</span></button>
+                    <button type="button" class="tv-ans" data-ok><span class="tv-letter">B.</span><span class="tv-opt">10</span></button>
+                    <button type="button" class="tv-ans"><span class="tv-letter">C.</span><span class="tv-opt">15</span></button>
+                    <button type="button" class="tv-ans"><span class="tv-letter">D.</span><span class="tv-opt">20</span></button>
                   </div>
                   <p class="tv-feedback" aria-live="polite"></p>
                 </div>

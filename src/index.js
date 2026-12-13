@@ -245,7 +245,7 @@ if (quiz) {
       feedback.className = `tv-feedback ${ok ? "is-good" : "is-bad"}`;
       feedback.textContent = ok
         ? "Correct ! +850 pts — clique pour rejouer"
-        : "Raté, c'était 5 ! — clique pour rejouer";
+        : "Raté, c'était 10 ! — clique pour rejouer";
     })
   );
 }
