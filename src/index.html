@@ -1,463 +1,557 @@
 <!DOCTYPE html>
-<html lang="fr" class="sr">
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <link rel="shortcut icon" type="image/png" href="assets/favicon.png" />
 
     <title>Jules Le Corre | Développeur Web</title>
     <meta name="keywords" content="jules le corre, développeur web, fullstack, react, symfony" />
     <meta name="description" content="Jules Le Corre | Développeur Web Fullstack" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Archivo:wdth,wght@62..125,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Kalam:wght@300;400;700&family=Outfit:wght@400..800&family=Poppins:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&display=block"
     />
     <link rel="stylesheet" href="styles.scss" />
-    <script
-      defer
-      src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"
-    ></script>
   </head>
 
   <body>
-    <div id="top"></div>
-
-    <!-- **** Navbar **** -->
-    <nav class="site-nav">
-      <div class="site-nav__container">
-        <a href="#top" class="site-nav__logo">
-          <img src="assets/logo.png" alt="JC" class="site-nav__logo-img" />
-          <span>Jules Le Corre</span>
-        </a>
-        <ul class="site-nav__links">
-          <li><a href="#top" class="site-nav__link site-nav__link--active">Accueil</a></li>
-          <li><a href="#experience" class="site-nav__link">Expérience</a></li>
-          <li><a href="#skills" class="site-nav__link">Compétences</a></li>
-          <li><a href="#projects" class="site-nav__link">Projets</a></li>
-          <li><a href="#contact" class="site-nav__link">Contact</a></li>
-        </ul>
-        <a href="#contact" class="site-nav__cta">Me Contacter</a>
-        <button class="site-nav__toggle" aria-label="Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </nav>
-    <!-- /END Navbar -->
-
-    <!-- **** Hero Section **** -->
-    <section id="hero" class="hero">
-      <div class="hero__blob-blue"></div>
-      <div class="hero__container">
-        <div class="hero__content load-hidden">
-          <p class="hero__subtitle"><span class="hero__radar"></span>DISPONIBLE POUR DE NOUVEAUX PROJETS</p>
-          <h1 class="hero__title">
-            Salut, moi c'est <span class="text-color-main">Jules</span>.
-            <strong class="hero__role">Développeur web.</strong>
-          </h1>
-          <p class="hero__description">
-            <span class="hero__description-mobile">Je suis <strong>développeur web</strong>, je maîtrise</span><span class="hero__description-desktop">Je maîtrise</span> les technologies modernes et
-            transforme des défis complexes en solutions numériques fluides et
-            performantes.
-          </p>
-          <div class="hero__actions">
-            <a rel="noreferrer" target="_blank" class="cta-btn cta-btn--primary" href="assets/resume.pdf">
-              Voir mon CV <span class="material-symbols-outlined">download</span>
-            </a>
-            <a rel="noreferrer" class="cta-btn cta-btn--outline" href="#projects">
-              Explorer mes projets
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- /END Hero Section -->
-
-    <!-- **** Experience Section **** -->
-    <section id="experience" class="experience">
-      <div class="container">
-        <div class="experience__header load-hidden">
-          <div class="experience__header-left">
-            <h2 class="experience__label">EXPÉRIENCE</h2>
-          </div>
-          <div class="experience__header-right">
-            <span class="experience__since">DÉVELOPPEUR WEB DEPUIS 2022</span>
-          </div>
-        </div>
-
-        <div class="experience__timeline">
-          <div class="experience__item load-hidden">
-            <div class="experience__date">2024 — Aujourd'hui</div>
-            <div class="experience__details">
-              <h3 class="experience__title">Développeur Web Freelance</h3>
-              <p class="experience__text">Interventions sur plusieurs projets (back-end, front-end, API).<br>Conception et développement d’applications web pour différents clients.</p>
-            </div>
-            <div class="experience__company">FREELANCE</div>
-          </div>
-
-          <div class="experience__item load-hidden">
-            <div class="experience__date">2025 — 2026</div>
-            <div class="experience__details">
-              <h3 class="experience__title">Développeur Web Fullstack (Stagiaire)</h3>
-              <p class="experience__text">Développement avec React d'une interface utilisateur pour les salariés, possibilité de visualiser les annonces sur une partie blog et de faire une/des demande(s) de congé.</p>
-            </div>
-            <div class="experience__company">BEWAY</div>
-          </div>
-
-          <div class="experience__item load-hidden">
-            <div class="experience__date">2023 — 2025</div>
-            <div class="experience__details">
-              <h3 class="experience__title">Développeur Wordpress / UI/UX Designer (Alternance)</h3>
-              <p class="experience__text">Développement d'un site vitrine et création d'un thème Wordpress.<br>Wireframing, prototypage et maquettage du site.</p>
-            </div>
-            <div class="experience__company">THERMIUP</div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- /END Experience Section -->
-
-    <!-- **** Skills Section **** -->
-    <section id="skills" class="experience">
-      <div class="container">
-        <div class="experience__skills">
-          <div class="experience__skills-header load-hidden">
-            <h2 class="experience__label">COMPÉTENCES</h2>
-          </div>
-          <div class="experience__marquee load-hidden">
-            <div class="experience__marquee-track">
-              <span class="experience__skill"><span class="experience__skill-dot"></span>React</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Symfony</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Node.js</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>PHP</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>WordPress</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>MongoDB</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>MySQL</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Java</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Spring Boot</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Next.js</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Nextra</span>
-              <!-- duplicated for seamless loop -->
-              <span class="experience__skill"><span class="experience__skill-dot"></span>React</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Symfony</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Node.js</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>PHP</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>WordPress</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>MongoDB</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>MySQL</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Java</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Spring Boot</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Next.js</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Nextra</span>
-            </div>
-          </div>
-          <div class="experience__marquee experience__marquee--reverse load-hidden">
-            <div class="experience__marquee-track">
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Docker</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Express</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>JavaScript</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>TypeScript</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Tailwind CSS</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>UI/UX Design</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Git</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Java</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Spring Boot</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>NestJS</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>PostgreSQL</span>
-              <!-- duplicated for seamless loop -->
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Docker</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Express</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>JavaScript</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>TypeScript</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Tailwind CSS</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>UI/UX Design</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Git</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Java</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>Spring Boot</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>NestJS</span>
-              <span class="experience__skill"><span class="experience__skill-dot"></span>PostgreSQL</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- /END Skills Section -->
-
-    <!-- **** Projects Section **** -->
-    <section id="projects" class="projects">
-      <div class="container">
-        <div class="projects__header load-hidden">
-          <span class="projects__label">PROJETS</span>
-          <h2 class="projects__title">Fullstack<br />& autres projets.</h2>
-          <p class="projects__description">
-            Sélection de quelques projets web que j'ai pu
-            réaliser sur différentes stack.
-          </p>
-        </div>
-
-        <div class="projects__grid">
-          <!-- Project 1: Encherr -->
-          <div class="project-card project-card--span-7 load-hidden">
-            <a rel="noreferrer" href="https://encherr.juleslecorre.fr/" target="_blank" class="project-card__link">
-              <div class="project-card__image-wrapper">
-                <img
-                  alt="Encherr"
-                  class="project-card__image"
-                  src="assets/minia-encherr.png"
-                />
-              </div>
-              <div class="project-card__info">
-                <span class="material-symbols-outlined project-card__arrow">arrow_outward</span>
-                <h3 class="project-card__title">Encherr</h3>
-                <p class="project-card__text">
-                  Plateforme d'enchères en ligne permettant aux utilisateurs de mettre en vente des objets et d'enchérir en temps réel. Les utilisateurs peuvent créer des annonces, suivre les enchères en cours et recevoir des notifications sur leurs activités. L'application intègre également un système de paiement sécurisé pour faciliter les transactions entre acheteurs et vendeurs.
-                </p>
-                <div class="project-card__tags">
-                  <span class="tag">JAVA</span>
-                  <span class="tag">SPRINGBOOT</span>
-                  <span class="tag">MYSQL</span>
-                  <span class="tag">STRIPE</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <!-- Project 2: Beway Intranet -->
-          <div class="project-card project-card--span-3 load-hidden">
-            <a rel="noreferrer" href="/beway-intranet/" class="project-card__link">
-              <div class="project-card__image-wrapper">
-                <img
-                  alt="Beway Intranet"
-                  class="project-card__image"
-                  src="assets/minia-intranet-2.png"
-                />
-              </div>
-              <div class="project-card__info">
-                <span class="material-symbols-outlined project-card__arrow">arrow_outward</span>
-                <h3 class="project-card__title">Beway Intranet</h3>
-                <p class="project-card__text">
-                  Une application web interne permettant aux employés
-                  de centraliser la gestion d'historique, les demandes de
-                  congés et la publication d'annonces.
-                </p>
-                <div class="project-card__tags">
-                  <span class="tag">REACT</span>
-                  <span class="tag">NODEJS</span>
-                  <span class="tag">EXPRESS</span>
-                  <span class="tag">MONGODB</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <!-- Project 3: Sortir.com -->
-          <div class="project-card project-card--span-6 load-hidden">
-            <a rel="noreferrer" href="https://sortir.juleslecorre.fr/" target="_blank" class="project-card__link">
-              <div class="project-card__image-wrapper">
-                <img
-                  alt="Sortir.com"
-                  class="project-card__image"
-                  src="assets/minia-sortir.com.png"
-                />
-              </div>
-              <div class="project-card__info">
-                <span class="material-symbols-outlined project-card__arrow">arrow_outward</span>
-                <h3 class="project-card__title">Sortir.com</h3>
-                <p class="project-card__text">
-                  Application web conçue pour permettre aux
-                  utilisateurs de créer et de s'inscrire à des sorties. 
-                  Les utilisateurs peuvent communiquer via une messagerie individuellement ou par groupe.
-                  Ils peuvent également enregistrer les sorties qui les intéressent pour plus tard ou s'inscrire directement.
-                </p>
-                <div class="project-card__tags">
-                  <span class="tag">SYMFONY</span>
-                  <span class="tag">DOCKER</span>
-                  <span class="tag">MYSQL</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <!-- Project 4: ThermiUp -->
-          <div class="project-card project-card--span-4 load-hidden">
-            <a rel="noreferrer" href="https://thermiup.fr/" target="_blank" class="project-card__link">
-              <div class="project-card__image-wrapper">
-                <img
-                  alt="Thermiup.fr"
-                  class="project-card__image"
-                  src="assets/minia-thermiup.png"
-                />
-              </div>
-              <div class="project-card__info">
-                <span class="material-symbols-outlined project-card__arrow">arrow_outward</span>
-                <h3 class="project-card__title">Thermiup.fr</h3>
-                <p class="project-card__text">
-                  Site vitrine conçu pour présenter les services d'une entreprise spécialisée dans les
-                  solutions thermiques. Le thème a été entièrement dévleloppé de A à Z, il permet à l'administrateur de poster des articles via le back office de wordpress qui s'adaptent au thème développé.
-                <div class="project-card__tags">
-                  <span class="tag">WORDPRESS</span>
-                  <span class="tag">PHP</span>
-                  <span class="tag">JAVASCRIPT</span>
-                  <span class="tag">MYSQL</span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <!-- Project 5: Trivia Battle -->
-          <div class="project-card project-card--wide load-hidden">
-            <a rel="noreferrer" href="https://trivia-battle-tau.vercel.app/" target="_blank" class="project-card__link">
-              <div class="project-card__image-wrapper">
-                <img
-                  alt="Trivia Battle"
-                  class="project-card__image"
-                  src="assets/minia-trivia-battle.png"
-                />
-              </div>
-              <div class="project-card__info">
-                <span class="material-symbols-outlined project-card__arrow">arrow_outward</span>
-                <h3 class="project-card__title">Trivia Battle</h3>
-                <p class="project-card__text">
-                  Jeu de quiz multijoueur en ligne où les utilisateurs s'affrontent
-                  en temps réel sur des questions de culture générale. Chaque joueur
-                  dispose d'un compte personnel pour suivre ses scores, défier ses amis
-                  et grimper dans le classement.
-                </p>
-                <div class="project-card__tags">
-                  <span class="tag">NEXTJS</span>
-                  <span class="tag">NESTJS</span>
-                  <span class="tag">NEXTRA</span>
-                  <span class="tag">POSTGRESQL</span>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- /END Projects Section -->
-
-    <!-- **** Contact CTA Section **** -->
-    <section class="contact-cta">
-      <div class="container">
-        <div class="contact-cta__content load-hidden">
-          <h2 class="contact-cta__title">Vous avez un projet ?</h2>
-          <p class="contact-cta__text">
-            Je suis actuellement disponible pour de nouvelles
-            collaborations. Créons quelque chose de remarquable
-            ensemble.
-          </p>
-          <a rel="noreferrer" href="#contact" class="cta-btn cta-btn--primary">
-            Lancer une Conversation
+    <div class="deck" id="deck">
+      <!-- ===== Barre du haut ===== -->
+      <header class="chrome-top">
+        <a href="#accueil" data-go="accueil" class="brand" aria-label="Accueil">JLC</a>
+        <nav class="tabs" aria-label="Sections">
+          <a href="#accueil" data-go="accueil" data-group="accueil" class="tabs__link">
+            <span class="tabs__sq tabs__sq--y"></span>accueil
           </a>
-        </div>
-      </div>
-    </section>
-    <!-- /END Contact CTA -->
+          <a href="#parcours" data-go="parcours" data-group="parcours" class="tabs__link">
+            <span class="tabs__sq tabs__sq--g"></span>parcours
+          </a>
+          <a href="#encherr" data-go="encherr" data-group="projets" class="tabs__link">
+            <span class="tabs__sq tabs__sq--p"></span>projets
+          </a>
+          <a href="#contact" data-go="contact" data-group="contact" class="tabs__link">
+            <span class="tabs__sq tabs__sq--b"></span>contact
+          </a>
+        </nav>
+        <span class="counter" aria-live="polite"><b id="counter-cur">01</b>/<span id="counter-total">08</span></span>
+      </header>
 
-    <!-- **** Contact Section **** -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <div class="contact__header load-hidden">
-          <h2 class="contact__section-title">Débuter<br>une conversation.</h2>
-          <p class="contact__section-subtitle">Si vous avez un projet spécifique en tête ou que vous souhaitez explorer de nouvelles possibilités, je suis là pour traduire votre vision en une solution digitale.</p>
-        </div>
-        <div class="contact__grid">
-          <div class="contact__form-col load-hidden">
-            <form class="contact__form" action="https://formspree.io/f/xykbdjkd" method="POST">
-              <div class="contact__form-row">
-                <div class="contact__form-group">
-                  <label for="name">PRÉNOM, NOM</label>
-                  <input type="text" id="name" name="name" placeholder="Votre nom complet" />
+      <main class="track" id="track">
+        <!-- =========================================================
+             01 · ACCUEIL (carnet)
+        ========================================================== -->
+        <section class="slide nb" data-slug="accueil" data-label="Accueil" data-group="accueil">
+          <div class="slide__fit">
+            <div class="intro">
+              <figure class="polaroid intro__polaroid" data-in style="--i: 4">
+                <span class="tape tape--tl"></span>
+                <img src="assets/profile-polaroid.jpg" alt="Photo de Jules Le Corre" />
+                <figcaption class="hand">moi, en vrai :)</figcaption>
+              </figure>
+
+              <div class="hero">
+                <p class="hand hero__hi" data-in style="--i: 0">je m'appelle</p>
+                <div class="hero__name" data-in style="--i: 1">
+                  <span class="sticker sticker--g hero__st hero__st--l">fait des applis</span>
+                  <span class="sticker sticker--y hero__st hero__st--r">soigne les détails</span>
+                  <div class="selection">
+                    <h1 class="pixel hero__title">JULES</h1>
+                    <i class="selection__h selection__h--tl"></i><i class="selection__h selection__h--tr"></i>
+                    <i class="selection__h selection__h--bl"></i><i class="selection__h selection__h--br"></i>
+                  </div>
                 </div>
-                <div class="contact__form-group">
-                  <label for="email">ADRESSE EMAIL</label>
-                  <input type="email" id="email" name="email" placeholder="votre@email.com" />
+                <div class="hero__meta" data-in style="--i: 2">
+                  <span class="sticker sticker--y">développeur web</span>
+                  <span class="mono hero__status"><span class="pulse"></span>dispo pour de nouveaux projets</span>
+                  <span class="sticker sticker--g">fullstack ↗</span>
+                </div>
+                <p class="hero__lead" data-in style="--i: 3">
+                  Je conçois des applis web qui <mark>vous simplifient la vie</mark>
+                  <span class="hero__flower" aria-hidden="true">✿</span>
+                </p>
+                <div class="hero__ctas" data-in style="--i: 4">
+                  <a href="#contact" data-go="contact" class="btn-ink">
+                    <span class="material-symbols-outlined">mail</span>me contacter
+                  </a>
+                  <a href="assets/resume.pdf" target="_blank" rel="noreferrer" class="btn-paper">
+                    <span class="material-symbols-outlined">download</span>mon cv
+                  </a>
                 </div>
               </div>
-              <div class="contact__form-group">
-                <label for="subject">SUJET</label>
-                <select id="subject" name="subject">
-                  <option>Conception de projet</option>
-                  <option>Correction de bug</option>
-                  <option>Recrutement</option>
-                  <option>Autres</option>
-                </select>
+
+              <div class="intro__side" data-in style="--i: 5">
+                <div class="note note--y">
+                  <span class="tape tape--top"></span>
+                  <p class="hand">
+                    astuce : tourne les pages avec <b>← →</b>, la molette ou en swipant !
+                  </p>
+                </div>
+                <svg class="doodle-arrow" viewBox="0 0 160 90" aria-hidden="true">
+                  <path d="M10 14 C 50 0, 92 18, 84 42 C 76 66, 112 78, 146 62" pathLength="100" />
+                  <path d="M132 52 L 146 62 L 130 72" />
+                </svg>
               </div>
-              <div class="contact__form-group">
-                <label for="message">MESSAGE</label>
-                <textarea id="message" name="message" rows="5" placeholder="Parlez moi de votre projet"></textarea>
-              </div>
-              <button type="submit" class="cta-btn cta-btn--primary">
-                Envoyer Message
-              </button>
-              <p class="contact__form-status"></p>
-            </form>
-          </div>
-          <div class="contact__info-col load-hidden">
-            <div class="contact__info-block">
-              <div class="contact__info-icon">
-                <span class="material-symbols-outlined">alternate_email</span>
-              </div>
-              <div>
-                <span class="contact__info-label">EMAIL</span>
-                <a href="mailto:lecorrejules10@gmail.com">lecorrejules10@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact__info-block">
-              <div class="contact__info-icon contact__info-icon--location">
-                <span class="material-symbols-outlined">location_on</span>
-              </div>
-              <div>
-                <span class="contact__info-label">BASÉ SUR</span>
-                <p>Paris, 75014</p>
-              </div>
-            </div>
-            <div class="contact__social-section">
-              <h3 class="contact__social-title">Sur les réseaux</h3>
-              <div class="contact__socials">
-                <a rel="noreferrer" href="https://www.linkedin.com/in/jules-le-corre-4017a91b7/" target="_blank" class="contact__social-btn">
-                  LinkedIn
-                </a>
-                <a rel="noreferrer" href="https://github.com/SA2N12" target="_blank" class="contact__social-btn">
-                  GitHub
-                </a>
+
+              <div class="intro__about">
+                <span class="label-box" data-in style="--i: 5">à propos</span>
+                <p class="hand intro__text" data-in style="--i: 6">
+                  Développeur web fullstack basé à Paris. Je maîtrise les technologies modernes et je
+                  transforme des défis complexes en solutions numériques fluides et performantes,
+                  de la base de données jusqu'au dernier pixel de l'interface.
+                </p>
+                <div class="chips" data-in style="--i: 7">
+                  <span class="chip chip--y"><i class="material-symbols-outlined">code</i>Fullstack</span>
+                  <span class="chip chip--g"><i class="material-symbols-outlined">database</i>API &amp; bases de données</span>
+                  <span class="chip chip--p"><i class="material-symbols-outlined">palette</i>UI/UX Design</span>
+                  <span class="chip chip--b"><i class="material-symbols-outlined">web</i>WordPress sur-mesure</span>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-    <!-- /END Contact Section -->
+        </section>
 
-    <!-- **** Footer Section **** -->
-    <footer class="footer">
-      <div class="container">
-        <p class="footer__name">JULES LE CORRE</p>
-        <div class="footer__links">
-          <a rel="noreferrer" href="mailto:lecorrejules10@gmail.com">EMAIL</a>
-          <a rel="noreferrer" href="https://www.linkedin.com/in/jules-le-corre-4017a91b7/" target="_blank">LINKEDIN</a>
-          <a rel="noreferrer" href="https://github.com/SA2N12" target="_blank">GITHUB</a>
-        </div>
-        <p class="footer__text">
-          © 2025 Jules Le Corre | Developeur + Web Passionné
-        </p>
-      </div>
-    </footer>
-    <!-- /END Footer Section -->
+        <!-- =========================================================
+             02 · PARCOURS (carnet)
+        ========================================================== -->
+        <section class="slide nb" data-slug="parcours" data-label="Parcours" data-group="parcours">
+          <div class="slide__fit">
+            <div class="career">
+              <div class="career__head" data-in style="--i: 0">
+                <span class="label-box">parcours</span>
+                <span class="hand career__since">dév web depuis 2022 ↓</span>
+              </div>
 
-    <!-- Back to top button -->
-    <a href="#top" class="back-to-top" aria-label="Retour en haut">
-      <span class="material-symbols-outlined">keyboard_arrow_up</span>
-    </a>
+              <div class="career__cards">
+                <article class="index-card" data-in style="--i: 1">
+                  <span class="tape tape--top"></span>
+                  <span class="mono index-card__date">2024 — aujourd'hui</span>
+                  <h3 class="index-card__title">Développeur web freelance</h3>
+                  <span class="sticker sticker--y">freelance</span>
+                  <p>
+                    Interventions sur plusieurs projets (back-end, front-end, API). Conception et
+                    développement d'applications web pour différents clients.
+                  </p>
+                </article>
+                <article class="index-card" data-in style="--i: 2">
+                  <span class="tape tape--top"></span>
+                  <span class="mono index-card__date">2025 — 2026</span>
+                  <h3 class="index-card__title">Développeur web fullstack <small>(stage)</small></h3>
+                  <span class="sticker sticker--p">beway</span>
+                  <p>
+                    Interface React pour les salariés : annonces façon blog et demandes de congé
+                    directement depuis l'intranet.
+                  </p>
+                </article>
+                <article class="index-card" data-in style="--i: 3">
+                  <span class="tape tape--top"></span>
+                  <span class="mono index-card__date">2023 — 2025</span>
+                  <h3 class="index-card__title">Développeur WordPress / UI-UX designer <small>(alternance)</small></h3>
+                  <span class="sticker sticker--b">thermiup</span>
+                  <p>
+                    Développement d'un site vitrine et création d'un thème WordPress. Wireframing,
+                    prototypage et maquettage du site.
+                  </p>
+                </article>
+              </div>
 
-    <script defer type="module" src="index.js"></script>
+              <div class="career__skills">
+                <div class="career__skills-head" data-in style="--i: 4">
+                  <span class="label-box">compétences</span>
+                  <span class="legend mono">
+                    <i class="legend__sq chip--p"></i>front
+                    <i class="legend__sq chip--g"></i>back
+                    <i class="legend__sq chip--b"></i>données
+                    <i class="legend__sq chip--y"></i>outils
+                  </span>
+                </div>
+                <div class="chips chips--center" data-in style="--i: 5">
+                  <span class="chip chip--p">React</span>
+                  <span class="chip chip--p">Next.js</span>
+                  <span class="chip chip--p">JavaScript</span>
+                  <span class="chip chip--p">TypeScript</span>
+                  <span class="chip chip--p">Tailwind CSS</span>
+                  <span class="chip chip--p">UI/UX Design</span>
+                  <span class="chip chip--g">Node.js</span>
+                  <span class="chip chip--g">Express</span>
+                  <span class="chip chip--g">NestJS</span>
+                  <span class="chip chip--g">Symfony</span>
+                  <span class="chip chip--g">PHP</span>
+                  <span class="chip chip--g">Java</span>
+                  <span class="chip chip--g">Spring Boot</span>
+                  <span class="chip chip--b">MySQL</span>
+                  <span class="chip chip--b">PostgreSQL</span>
+                  <span class="chip chip--b">MongoDB</span>
+                  <span class="chip chip--y">Docker</span>
+                  <span class="chip chip--y">Git</span>
+                  <span class="chip chip--y">WordPress</span>
+                  <span class="chip chip--y">Nextra</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             03 · ENCHERR (univers : site d'enchères épuré, bleu)
+        ========================================================== -->
+        <section class="slide t-encherr" data-slug="encherr" data-label="Encherr" data-group="projets">
+          <div class="slide__fit">
+            <div class="proj">
+              <div class="proj__text">
+                <span class="en-pill" data-in style="--i: 0">Projet 01 · enchères en ligne</span>
+                <h2 class="en-title" data-in style="--i: 1">Encherr</h2>
+                <p class="en-desc" data-in style="--i: 2">
+                  Plateforme d'enchères en ligne : les utilisateurs mettent des objets en vente et
+                  enchérissent en temps réel. Création d'annonces, suivi des enchères en cours,
+                  notifications sur leurs activités et paiement sécurisé entre acheteurs et vendeurs.
+                </p>
+                <div class="en-stats" data-in style="--i: 3">
+                  <div>
+                    <span class="en-label">Prix actuel</span>
+                    <span class="en-price">50 <small>€</small></span>
+                  </div>
+                  <div class="en-timer">
+                    <span class="en-label">Fin dans</span>
+                    <span class="en-count" data-countdown>
+                      <b>11</b><small>j</small> <b>23</b><small>h</small> <b>58</b><small>m</small> <b>52</b><small>s</small>
+                    </span>
+                  </div>
+                </div>
+                <a class="en-btn" href="https://encherr.juleslecorre.fr/" target="_blank" rel="noreferrer" data-in style="--i: 4">
+                  Voir le projet <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+              </div>
+
+              <div class="proj__visual en-visual" data-in style="--i: 2">
+                <span class="en-badge">En cours</span>
+                <div class="en-card">
+                  <img src="assets/shot-encherr.jpg" alt="Page d'accueil d'Encherr" loading="lazy" />
+                </div>
+              </div>
+
+              <div class="en-collections" data-in style="--i: 5">
+                <span class="en-label">Parcourir la stack :</span>
+                <span class="en-link en-link--on">Java</span>
+                <span class="en-link">Spring Boot</span>
+                <span class="en-link">MySQL</span>
+                <span class="en-link">Stripe</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             04 · BEWAY INTRANET (univers : appli interne, orange)
+        ========================================================== -->
+        <section class="slide t-beway" data-slug="intranet" data-label="Beway Intranet" data-group="projets">
+          <div class="slide__fit">
+            <div class="bw-window" data-in style="--i: 0">
+              <aside class="bw-side">
+                <div class="bw-logo">
+                  <span class="bw-shield"><span class="material-symbols-outlined">shield</span></span>
+                  <b>BEWAY</b> Intranet
+                </div>
+                <span class="bw-nav bw-nav--on"><span class="material-symbols-outlined">campaign</span>Annonces</span>
+                <span class="bw-nav"><span class="material-symbols-outlined">edit_document</span>Faire une demande</span>
+                <span class="bw-nav"><span class="material-symbols-outlined">space_dashboard</span>Tableau de bord</span>
+                <span class="bw-nav bw-nav--out"><span class="material-symbols-outlined">logout</span>Déconnexion</span>
+              </aside>
+
+              <div class="bw-main">
+                <span class="bw-kicker" data-in style="--i: 1">Projet 02 · stage</span>
+                <h2 class="bw-title" data-in style="--i: 1">Beway Intranet</h2>
+                <p class="bw-sub" data-in style="--i: 2">Retrouvez les actus, les congés et les infos internes</p>
+
+                <article class="bw-post" data-in style="--i: 3">
+                  <div class="bw-media">
+                    <video src="assets/demo.mp4" muted loop playsinline preload="none" poster="assets/collage-intranet.jpg"></video>
+                    <span class="bw-read"><span class="material-symbols-outlined">visibility</span>Lu</span>
+                  </div>
+                  <div class="bw-body">
+                    <div class="bw-views"><span><i style="width: 60%"></i></span>6 / 10 vues</div>
+                    <h3>L'intranet des salariés</h3>
+                    <p class="bw-meta">
+                      <span class="material-symbols-outlined">person</span>Jules Le Corre
+                      <span class="material-symbols-outlined">calendar_month</span>2025 — 2026
+                    </p>
+                    <p class="bw-desc">
+                      Une application web interne permettant aux employés de centraliser la gestion
+                      d'historique, les demandes de congés et la publication d'annonces.
+                    </p>
+                    <div class="bw-tags">
+                      <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
+                    </div>
+                    <a class="bw-btn" href="/beway-intranet/">
+                      Voir l'étude de cas <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             05 · SORTIR.COM (univers : beige, violet, sorties)
+        ========================================================== -->
+        <section class="slide t-sortir" data-slug="sortir" data-label="Sortir.com" data-group="projets">
+          <span class="so-blob" aria-hidden="true"></span>
+          <div class="slide__fit">
+            <div class="so">
+              <span class="so-logo" data-in style="--i: 0">Sortir<span>.com</span></span>
+              <h2 class="so-title" data-in style="--i: 1">Découvrez les meilleures sorties <span aria-hidden="true">🎉</span></h2>
+              <p class="so-desc" data-in style="--i: 2">
+                Application web pour créer des sorties et s'y inscrire. Les utilisateurs échangent via
+                une messagerie individuelle ou de groupe, et enregistrent les sorties qui les
+                intéressent pour plus tard.
+              </p>
+
+              <div class="so-search" data-in style="--i: 3">
+                <span class="so-field"><span class="material-symbols-outlined">location_on</span>Symfony</span>
+                <span class="so-field"><span class="material-symbols-outlined">sports_soccer</span>Docker</span>
+                <span class="so-field"><span class="material-symbols-outlined">calendar_month</span>MySQL</span>
+                <a class="so-btn" href="https://sortir.juleslecorre.fr/" target="_blank" rel="noreferrer">Voir le site</a>
+              </div>
+
+              <div class="so-cards">
+                <article class="so-card" data-in style="--i: 4">
+                  <div class="so-card__img">
+                    <img src="assets/shot-sortir.jpg" alt="Accueil de Sortir.com" loading="lazy" />
+                    <span class="so-bookmark material-symbols-outlined">bookmark</span>
+                  </div>
+                  <div class="so-card__body">
+                    <h3>Projet 03 · L'accueil</h3>
+                    <p><span class="material-symbols-outlined">map</span>Recherche par lieu, type et date</p>
+                    <div class="so-card__foot">
+                      <span class="so-chip">Recherche</span><span class="so-chip so-chip--g">Ouverte</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="so-card" data-in style="--i: 5">
+                  <div class="so-card__img">
+                    <img src="assets/collage-sortir.jpg" alt="Écrans de Sortir.com : sorties, amis, messagerie" loading="lazy" />
+                    <span class="so-bookmark material-symbols-outlined">bookmark</span>
+                  </div>
+                  <div class="so-card__body">
+                    <h3>Sorties, amis &amp; messagerie</h3>
+                    <p><span class="material-symbols-outlined">group</span>Inscriptions, amis, discussions de groupe</p>
+                    <div class="so-card__foot">
+                      <span class="so-chip">Messagerie</span><span class="so-chip so-chip--g">Ouverte</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             06 · THERMIUP (univers : vitrine corporate, bleu canard)
+        ========================================================== -->
+        <section class="slide t-thermi" data-slug="thermiup" data-label="ThermiUp" data-group="projets">
+          <div class="slide__fit">
+            <div class="th">
+              <div class="th-head" data-in style="--i: 0">
+                <span class="th-logo">Thermi<span>Up</span></span>
+                <span class="th-baseline">Récupération de chaleur sur eaux usées</span>
+                <a class="th-cta" href="https://thermiup.fr/" target="_blank" rel="noreferrer">Visiter le site</a>
+              </div>
+
+              <div class="th-hero">
+                <div class="th-img" data-in style="--i: 1">
+                  <img src="assets/shot-thermiup.jpg" alt="Visuel d'accueil de thermiup.fr" loading="lazy" />
+                </div>
+                <div class="th-panel" data-in style="--i: 2">
+                  <div class="th-tags"><span>#WordPress</span><span>#PHP</span><span>#JavaScript</span><span>#MySQL</span></div>
+                  <span class="th-kicker">Projet 04 · alternance</span>
+                  <h2 class="th-title">Un thème WordPress sur-mesure</h2>
+                  <p class="th-desc">
+                    Site vitrine d'une entreprise spécialisée dans les solutions thermiques. Thème
+                    développé de A à Z : l'administrateur publie ses articles depuis le back-office et
+                    ils s'adaptent automatiquement au thème.
+                  </p>
+                  <a class="th-more" href="https://thermiup.fr/" target="_blank" rel="noreferrer">
+                    En savoir plus <span class="material-symbols-outlined">chevron_right</span>
+                  </a>
+                  <div class="th-nav">
+                    <span class="th-line"></span>
+                    <button type="button" data-step="-1" aria-label="Projet précédent"><span class="material-symbols-outlined">west</span></button>
+                    <button type="button" data-step="1" aria-label="Projet suivant"><span class="material-symbols-outlined">east</span></button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="th-features">
+                <div data-in style="--i: 3"><span class="material-symbols-outlined">brush</span><b>Thème sur-mesure</b></div>
+                <div data-in style="--i: 4"><span class="material-symbols-outlined">edit_note</span><b>Back-office</b></div>
+                <div data-in style="--i: 5"><span class="material-symbols-outlined">devices</span><b>Responsive</b></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             07 · TRIVIA BATTLE (univers : damier violet, quiz)
+        ========================================================== -->
+        <section class="slide t-trivia" data-slug="trivia" data-label="Trivia Battle" data-group="projets">
+          <div class="tv-bg" aria-hidden="true">
+            <svg width="0" height="0" style="position: absolute">
+              <filter id="tv-wave" x="-10%" y="-10%" width="120%" height="120%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.0025 0.004" numOctaves="1" seed="7" />
+                <feDisplacementMap in="SourceGraphic" scale="130" xChannelSelector="R" yChannelSelector="G" />
+              </filter>
+            </svg>
+            <div class="tv-checker"></div>
+          </div>
+
+          <div class="slide__fit">
+            <div class="tv">
+              <div class="tv-heading" data-in style="--i: 0">
+                <h2 class="tv-title">Trivia</h2>
+                <span class="tv-badge">Battle</span>
+              </div>
+
+              <div class="tv-cards">
+                <div class="tv-card" data-in style="--i: 1">
+                  <div class="tv-row">
+                    <span class="tv-pill tv-pill--soft">Projet 05</span>
+                    <span class="tv-pill tv-pill--line">Multijoueur</span>
+                  </div>
+                  <p class="tv-desc">
+                    Jeu de quiz multijoueur en ligne : les joueurs s'affrontent en temps réel sur des
+                    questions de culture générale. Chaque joueur a son compte pour suivre ses scores,
+                    défier ses amis et grimper dans le classement.
+                  </p>
+                  <div class="tv-stats">
+                    <div><b>10</b><span>questions</span></div>
+                    <div><b>Live</b><span>temps réel</span></div>
+                    <div><b>Top</b><span>classement</span></div>
+                  </div>
+                  <div class="tv-tags"><span>Next.js</span><span>NestJS</span><span>Nextra</span><span>PostgreSQL</span></div>
+                  <a class="tv-btn" href="https://trivia-battle-tau.vercel.app/" target="_blank" rel="noreferrer">
+                    <span class="material-symbols-outlined">sports_esports</span>Jouer à Trivia Battle
+                  </a>
+                </div>
+
+                <div class="tv-card tv-quiz" data-in style="--i: 2" data-quiz>
+                  <div class="tv-row">
+                    <span class="tv-pill tv-pill--soft">1/1</span>
+                    <span class="tv-pill tv-pill--line">Portfolio</span>
+                    <span class="tv-timer">?</span>
+                  </div>
+                  <h3 class="tv-q">Combien de projets sont présentés dans ce portfolio ?</h3>
+                  <div class="tv-answers">
+                    <button type="button" class="tv-ans"><span class="tv-letter">A.</span><span class="tv-opt">3</span></button>
+                    <button type="button" class="tv-ans"><span class="tv-letter">B.</span><span class="tv-opt">4</span></button>
+                    <button type="button" class="tv-ans" data-ok><span class="tv-letter">C.</span><span class="tv-opt">5</span></button>
+                    <button type="button" class="tv-ans"><span class="tv-letter">D.</span><span class="tv-opt">6</span></button>
+                  </div>
+                  <p class="tv-feedback" aria-live="polite"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             08 · CONTACT (carnet)
+        ========================================================== -->
+        <section class="slide nb" data-slug="contact" data-label="Contact" data-group="contact">
+          <div class="slide__fit">
+            <div class="contact">
+              <div class="contact__head">
+                <p class="hand hero__hi" data-in style="--i: 0">un projet en tête ? une question ?</p>
+                <div class="selection selection--sm" data-in style="--i: 1">
+                  <h2 class="pixel contact__title">PARLONS-EN</h2>
+                  <i class="selection__h selection__h--tl"></i><i class="selection__h selection__h--tr"></i>
+                  <i class="selection__h selection__h--bl"></i><i class="selection__h selection__h--br"></i>
+                </div>
+              </div>
+
+              <div class="contact__grid">
+                <form class="paper-form" action="https://formspree.io/f/xykbdjkd" method="POST" data-in style="--i: 2">
+                  <span class="tape tape--tl"></span>
+                  <span class="tape tape--tr"></span>
+                  <div class="paper-form__row">
+                    <label>
+                      <span class="mono">prénom, nom</span>
+                      <input type="text" name="name" placeholder="Votre nom complet" required />
+                    </label>
+                    <label>
+                      <span class="mono">email</span>
+                      <input type="email" name="email" placeholder="votre@email.com" required />
+                    </label>
+                  </div>
+                  <label>
+                    <span class="mono">sujet</span>
+                    <select name="subject">
+                      <option>Conception de projet</option>
+                      <option>Correction de bug</option>
+                      <option>Recrutement</option>
+                      <option>Autres</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span class="mono">message</span>
+                    <textarea name="message" rows="4" placeholder="Parlez-moi de votre projet…" required></textarea>
+                  </label>
+                  <div class="paper-form__foot">
+                    <button type="submit" class="btn-ink">
+                      <span class="material-symbols-outlined">send</span><span data-label>envoyer le message</span>
+                    </button>
+                    <p class="paper-form__status hand" aria-live="polite"></p>
+                  </div>
+                </form>
+
+                <div class="contact__notes">
+                  <a class="note note--y note--link" href="mailto:lecorrejules10@gmail.com" data-in style="--i: 3">
+                    <span class="tape tape--top"></span>
+                    <span class="mono note__label">email</span>
+                    <span class="hand note__value">lecorrejules10@gmail.com</span>
+                  </a>
+                  <div class="note note--g" data-in style="--i: 4">
+                    <span class="tape tape--top"></span>
+                    <span class="mono note__label">basé à</span>
+                    <span class="hand note__value">Paris, 75014</span>
+                  </div>
+                  <div class="note note--p" data-in style="--i: 5">
+                    <span class="tape tape--top"></span>
+                    <span class="mono note__label">ailleurs</span>
+                    <span class="note__links">
+                      <a class="sticker sticker--w" href="https://www.linkedin.com/in/jules-le-corre-4017a91b7/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+                      <a class="sticker sticker--w" href="https://github.com/SA2N12" target="_blank" rel="noreferrer">GitHub ↗</a>
+                      <a class="sticker sticker--w" href="assets/resume.pdf" target="_blank" rel="noreferrer">CV ↓</a>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="mono contact__foot" data-in style="--i: 6">© <span data-year>2026</span> Jules Le Corre · fait main, avec beaucoup de café</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ===== Navigation du bas ===== -->
+      <footer class="chrome-bottom">
+        <button type="button" class="nav-btn" id="prev" aria-label="Page précédente">
+          <span class="material-symbols-outlined">arrow_back</span><span class="nav-btn__txt" id="prev-label"></span>
+        </button>
+        <ol class="dots" id="dots" aria-label="Pages"></ol>
+        <button type="button" class="nav-btn nav-btn--next" id="next" aria-label="Page suivante">
+          <span class="nav-btn__txt" id="next-label"></span><span class="material-symbols-outlined">arrow_forward</span>
+        </button>
+      </footer>
+    </div>
+
+    <script type="module" src="index.js"></script>
   </body>
 </html>
