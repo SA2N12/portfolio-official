@@ -746,7 +746,15 @@ a.sticker {
   text-align: center;
 }
 
-.intro__text {
+.intro__note {
+  max-width: 620px;
+  padding: 22px 26px 18px;
+  rotate: -1.5deg;
+  margin-bottom: 6px;
+}
+
+.note p.intro__text {
+  margin-top: 4px;
   font-size: 18px;
   line-height: 1.45;
 }
