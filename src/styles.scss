@@ -165,16 +165,25 @@ p {
   }
 }
 
+/* Logo JC collé comme un sticker */
 .brand {
-  font: 700 17px/1 var(--f-pixel);
-  text-decoration: none;
+  display: block;
+  padding: 7px;
   background: var(--white);
   border: 2px solid var(--ink);
-  padding: 8px 10px 7px;
+  border-radius: 10px;
   box-shadow: 3px 3px 0 var(--ink);
-  transition: transform 0.2s, box-shadow 0.2s;
+  rotate: -5deg;
+  transition: transform 0.2s, box-shadow 0.2s, rotate 0.3s var(--pop);
+
+  img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+  }
 
   &:hover {
+    rotate: 3deg;
     transform: translate(-1px, -1px);
     box-shadow: 4px 4px 0 var(--ink);
   }
@@ -477,27 +486,6 @@ a.sticker {
   }
 }
 
-.polaroid {
-  position: relative;
-  margin: 0;
-  padding: 10px 10px 0;
-  background: var(--white);
-  box-shadow: 0 14px 30px -12px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.05);
-
-  img {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    filter: grayscale(1) contrast(1.05);
-  }
-
-  figcaption {
-    padding: 8px 4px 10px;
-    text-align: center;
-    font-size: 17px;
-  }
-}
-
 .note {
   position: relative;
   display: block;
@@ -645,10 +633,9 @@ a.sticker {
   row-gap: 30px;
 }
 
-.intro__polaroid {
-  rotate: -5deg;
-  justify-self: start;
-  width: 200px;
+// La colonne de gauche reste vide pour garder le titre centré
+.hero {
+  grid-column: 2;
 }
 
 .intro__side {
@@ -713,32 +700,6 @@ a.sticker {
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 18px;
-}
-
-.hero__status {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 11px;
-  text-transform: uppercase;
-}
-
-.pulse {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #1fbf6a;
-  box-shadow: 0 0 0 0 rgba(31, 191, 106, 0.5);
-  animation: pulse 1.8s infinite;
-}
-
-@keyframes pulse {
-  70% {
-    box-shadow: 0 0 0 8px rgba(31, 191, 106, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(31, 191, 106, 0);
-  }
 }
 
 .hero__lead {
@@ -2226,14 +2187,13 @@ a.sticker {
     display: none;
   }
 
-  // Accueil : la photo passe au-dessus, la note disparaît
+  // Accueil : une seule colonne, la note disparaît
   .intro {
     grid-template-columns: 1fr;
     row-gap: 22px;
   }
-  .intro__polaroid {
-    justify-self: center;
-    width: 140px;
+  .hero {
+    grid-column: auto;
   }
   .intro__side {
     display: none;
@@ -2339,8 +2299,7 @@ a.sticker {
   .is-ready .slide.is-active [data-in] {
     animation: none;
   }
-  .hero__flower,
-  .pulse {
+  .hero__flower {
     animation: none;
   }
 }
