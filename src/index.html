@@ -26,12 +26,12 @@
     <div class="deck" id="deck">
       <!-- ===== Barre du haut ===== -->
       <header class="chrome-top">
-        <a href="#trivia" data-go="trivia" class="brand" aria-label="Accueil">JLC</a>
+        <a href="#accueil" data-go="accueil" class="brand" aria-label="Accueil">JLC</a>
         <nav class="tabs" aria-label="Sections">
-          <template><!-- onglets en pause, voir le <template> des slides plus bas -->
           <a href="#accueil" data-go="accueil" data-group="accueil" class="tabs__link">
             <span class="tabs__sq tabs__sq--y"></span>accueil
           </a>
+          <template><!-- onglet en pause, voir le <template> des slides plus bas -->
           <a href="#parcours" data-go="parcours" data-group="parcours" class="tabs__link">
             <span class="tabs__sq tabs__sq--g"></span>parcours
           </a>
@@ -47,9 +47,6 @@
       </header>
 
       <main class="track" id="track">
-        <!-- Slides mises en pause : pour les réactiver, sortir les <section> du <template>
-             (et décommenter les onglets accueil / parcours dans la barre du haut). -->
-        <template id="slides-en-pause">
         <!-- =========================================================
              01 · ACCUEIL (carnet)
         ========================================================== -->
@@ -123,6 +120,9 @@
           </div>
         </section>
 
+        <!-- Slides mises en pause : pour les réactiver, sortir les <section> du <template>
+             (et l'onglet parcours du <template> de la barre du haut). -->
+        <template id="slides-en-pause">
         <!-- =========================================================
              02 · PARCOURS (carnet)
         ========================================================== -->
