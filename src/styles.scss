@@ -639,6 +639,8 @@ a.sticker {
 }
 
 .intro__side {
+  grid-column: 3;
+  grid-row: 1;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -746,17 +748,21 @@ a.sticker {
   text-align: center;
 }
 
+// Post-it « à propos » : colonne de gauche, en bas (en face de l'astuce en haut à droite)
 .intro__note {
-  max-width: 620px;
-  padding: 22px 26px 18px;
-  rotate: -1.5deg;
-  margin-bottom: 6px;
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  justify-self: start;
+  width: 218px;
+  padding: 22px 18px 16px;
+  rotate: -3deg;
 }
 
 .note p.intro__text {
   margin-top: 4px;
-  font-size: 18px;
-  line-height: 1.45;
+  font-size: 16px;
+  line-height: 1.4;
 }
 
 /* ----- 02 · Parcours ----- */
@@ -2202,6 +2208,14 @@ a.sticker {
   }
   .hero {
     grid-column: auto;
+  }
+  .intro__note {
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: center;
+    width: auto;
+    max-width: 440px;
+    rotate: -1.5deg;
   }
   .intro__side {
     display: none;
