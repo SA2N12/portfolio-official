@@ -1876,6 +1876,169 @@ a.sticker {
 }
 
 /* ============================================================
+   Amoor — boutique Shopify : crème, serif Cormorant, Jost, vert sauge
+   ============================================================ */
+
+.t-amoor {
+  --am-cream: #f5f0e8;
+  --am-ink: #333030;
+  --am-sage: #a8b79c;
+  --am-sand: #d8c6a6;
+  background: var(--am-cream);
+  color: var(--am-ink);
+  font-family: "Jost", var(--f-body);
+}
+
+.am {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 34px 56px;
+}
+
+.am-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.am-kicker {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #7a756d;
+}
+
+.am-logo {
+  margin-top: 14px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 0.32em;
+}
+
+.am-title {
+  margin-top: 10px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(44px, 4.8vw, 66px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+.am-desc {
+  max-width: 470px;
+  margin-top: 18px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: #4d4943;
+}
+
+.am-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+
+  span {
+    padding: 5px 13px;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    background: #fdfbf7;
+    border: 1px solid var(--am-sand);
+    border-radius: 999px;
+  }
+}
+
+.am-btn {
+  margin-top: 26px;
+  padding: 16px 30px;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  color: #fff;
+  text-decoration: none;
+  background: var(--am-ink);
+  border-radius: 4px;
+  transition: background 0.25s;
+
+  &:hover {
+    background: #1d1b1b;
+  }
+}
+
+.am-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.am-hero img {
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  object-position: 65% center;
+  border-radius: 6px;
+}
+
+.am-rayons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+
+  figure {
+    margin: 0;
+  }
+
+  img {
+    width: 100%;
+    aspect-ratio: 3 / 3.4;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.5s ease;
+  }
+
+  figure:hover img {
+    transform: scale(1.03);
+  }
+
+  figcaption {
+    margin-top: 8px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    text-align: center;
+  }
+}
+
+.am-trust {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e3dccf;
+
+  > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14.5px;
+    font-weight: 400;
+    color: #4d4943;
+  }
+
+  .material-symbols-outlined {
+    font-size: 22px;
+    font-weight: 300;
+    color: #7d8f70;
+  }
+}
+
+/* ============================================================
    07 · Trivia Battle — damier violet ondulé, Anton, Poppins
    ============================================================ */
 
@@ -2285,6 +2448,14 @@ a.sticker {
 
   .tv-cards {
     grid-template-columns: 1fr;
+  }
+
+  .am {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .am-trust {
+    justify-content: flex-start;
   }
 }
 
